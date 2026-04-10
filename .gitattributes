@@ -1,0 +1,12 @@
+# Enforce consistent line endings
+* text=auto eol=lf
+
+# Language-specific diff drivers
+*.md text eol=lf diff=markdown linguist-documentation
+*.sh text eol=lf
+*.bat text eol=crlf
+
+# Binary files
+*.png binary
+*.jpg binary
+*.pdf binary
