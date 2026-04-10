@@ -23,8 +23,17 @@
 ### Basic Usage
 
 #### Windows
-1. Open `prevent-spin-down-for-windows.bat` in a text editor and update `set DRIVE_LETTER=D` to match your target drive.
-2. Double-click the file to run it. (Right-click and "Run as administrator" is recommended).
+Open Command Prompt (running as administrator is recommended) and execute the script with the target drive letter and the access interval (in seconds) as arguments:
+```cmd
+prevent-spin-down-for-windows.bat <drive_letter> <interval_seconds>
+```
+Example — keep the `D:` drive awake by accessing it every 60 seconds:
+```cmd
+prevent-spin-down-for-windows.bat D 60
+```
+Parameters:
+- `drive_letter`: Target drive letter (A–Z), without the colon.
+- `interval_seconds`: Access interval in seconds (positive integer).
 
 #### macOS
 Make the script executable:
